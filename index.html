@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>redBus | Premium Bus Travel</title>
+
+    <link rel="stylesheet" href="./style.css">
+
+    <style>
+        @media (max-width: 700px) {
+            .topbar {
+                flex-wrap: wrap;
+                gap: 12px;
+            }
+
+            .topbar nav {
+                flex-wrap: wrap;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header class="topbar">
+
+        <a href="#" class="logo">
+            <h1>redBus<span>.</span></h1>
+            <p>YOUR JOURNEY, OUR PRIORITY</p>
+        </a>
+
+        <nav>
+            <a href="#booking">Book Tickets</a>
+            <a href="#offers">Offers</a>
+            <a href="#tracking">Track Bus</a>
+            <a href="#history">My Bookings</a>
+        </nav>
+
+        <a href="#booking" class="nav-button">Book Now</a>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <span class="eyebrow">
+                PREMIUM BUS TRAVEL EXPERIENCE
+            </span>
+
+            <h2>
+                Travel beyond<br>
+                <span>the ordinary.</span>
+            </h2>
+
+            <p>
+                Discover comfortable journeys, amazing offers and
+                reliable bus services across India.
+            </p>
+
+            <a class="hero-button" href="#booking">
+                Book Your Journey →
+            </a>
+
+            <div class="hero-stats">
+
+                <div>
+                    <strong>24/7</strong>
+                    <small>Booking Access</small>
+                </div>
+
+                <div>
+                    <strong>Easy</strong>
+                    <small>Seat Selection</small>
+                </div>
+
+                <div>
+                    <strong>Secure</strong>
+                    <small>Booking System</small>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="hero-visual">
+
+            <img src="https://images.unsplash.com/photo-1570125909232-eb263c188f7e?auto=format&fit=crop&w=1200&q=85"
+                alt="Luxury bus">
+
+            <div class="image-caption">
+                <span>✦ PREMIUM JOURNEYS</span>
+                <strong>Travel in comfort</strong>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <main>
+
+        <!-- BOOKING SECTION -->
+        <section class="container booking-panel" id="booking">
+
+            <span class="eyebrow">PLAN YOUR TRIP</span>
+
+            <h2>Where would you like to go?</h2>
+
+            <p class="section-description">
+                Find your bus and plan your next journey easily.
+            </p>
+
+            <div class="search-grid">
+
+                <div class="input-box">
+
+                    <label for="from">FROM</label>
+
+                    <input type="text" id="from" placeholder="Enter departure city">
+
+                </div>
+
+                <div class="input-box">
+
+                    <label for="to">TO</label>
+
+                    <input type="text" id="to" placeholder="Enter destination city">
+
+                </div>
+
+                <div class="input-box">
+
+                    <label for="date">JOURNEY DATE</label>
+
+                    <input type="date" id="date">
+
+                </div>
+
+                <button type="button" onclick="searchBuses()">
+
+                    Search Buses →
+
+                </button>
+
+            </div>
+
+            <div id="results"></div>
+
+        </section>
+
+
+        <!-- OFFERS SECTION -->
+        <section class="offers-section" id="offers">
+
+            <span class="eyebrow">SPECIAL DEALS</span>
+
+            <h2>Offers made for your journey</h2>
+
+            <p class="section-description">
+                Enjoy exciting sample discounts on your bus bookings.
+            </p>
+
+            <div class="offer-grid">
+
+                <article class="offer-card offer-one">
+
+                    <span class="offer-icon">🎉</span>
+
+                    <p>FIRST BOOKING</p>
+
+                    <h3>10% OFF</h3>
+
+                    <p>Use code <strong>FIRST10</strong></p>
+
+                </article>
+
+                <article class="offer-card offer-two">
+
+                    <span class="offer-icon">🚌</span>
+
+                    <p>WEEKEND TRAVEL</p>
+
+                    <h3>15% OFF</h3>
+
+                    <p>Use code <strong>WEEKEND15</strong></p>
+
+                </article>
+
+                <article class="offer-card offer-three">
+
+                    <span class="offer-icon">⭐</span>
+
+                    <p>SPECIAL DEAL</p>
+
+                    <h3>20% OFF</h3>
+
+                    <p>Use code <strong>TRAVEL20</strong></p>
+
+                </article>
+
+            </div>
+
+            <p class="demo-note">
+                Sample promotional offers for this college project.
+            </p>
+
+        </section>
+
+
+        <!-- TRACKING SECTION -->
+        <section class="feature-section" id="tracking">
+
+            <div class="feature-heading">
+
+                <span class="eyebrow">
+                    JOURNEY INFORMATION
+                </span>
+
+                <h2>Know your journey better.</h2>
+
+                <p>
+                    View bus departure details, driver information and
+                    journey progress from one place.
+                </p>
+
+            </div>
+
+            <div class="feature-card">
+
+                <div class="feature-icon">📍</div>
+
+                <h3>Bus Tracking</h3>
+
+                <p>
+                    Demo GPS tracking and estimated arrival information.
+                </p>
+
+                <span class="status-pill">DEMO FEATURE</span>
+
+            </div>
+
+            <div class="feature-card">
+
+                <div class="feature-icon">👨‍✈️</div>
+
+                <h3>Driver Details</h3>
+
+                <p>
+                    Driver profile and boarding information for sample buses.
+                </p>
+
+                <span class="status-pill">DEMO FEATURE</span>
+
+            </div>
+
+        </section>
+
+
+        <!-- BOOKING HISTORY -->
+        <section class="container history-panel" id="history">
+
+            <span class="eyebrow">YOUR TRAVEL RECORD</span>
+
+            <h2>My Booking History</h2>
+
+            <p class="section-description">
+                Enter your mobile number to view your bookings.
+            </p>
+
+            <div class="history-search">
+
+                <input type="tel" id="historyPhone" placeholder="Enter your 10-digit mobile number" maxlength="10">
+
+                <button type="button" onclick="loadBookingHistory()">
+
+                    View My Bookings
+
+                </button>
+
+            </div>
+
+            <div id="bookingHistory"></div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-content">
+
+            <div>
+
+                <h2>redBus<span>.</span></h2>
+
+                <p>
+                    Travel comfortably. Travel confidently.
+                </p>
+
+            </div>
+
+            <div class="footer-links">
+
+                <a href="#booking">Book Tickets</a>
+
+                <a href="#offers">Offers</a>
+
+                <a href="#tracking">Track Bus</a>
+
+                <a href="#history">My Bookings</a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            © 2026 RedBus Clone | Academic Capstone Project
+
+        </div>
+
+    </footer>
+
+
+    <!-- REDBUS JAVASCRIPT -->
+    <script src="./script.js"></script>
+
+</body>
+
+</html>
